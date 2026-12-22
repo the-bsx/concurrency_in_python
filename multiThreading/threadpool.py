@@ -27,6 +27,7 @@ with ThreadPoolExecutor() as executor:
     # print(f2.result())
 
     # # using the map() method
+    
     results = executor.map(task, [1, 2])
     for result in results:
         print(result)
