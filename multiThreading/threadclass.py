@@ -31,8 +31,13 @@ def main() -> None:
         'https://httpbin.org/status/200',
         'https://httpbin.org/status/400'
     ]
+    # creating the threads
     threads = [HttpRequestThread(url) for url in urls]
+
+    # starting the threads
     [thread.start() for thread in threads]
+    
+    # joining the threads
     [thread.join() for thread in threads]
 
 if __name__ == "__main__":
