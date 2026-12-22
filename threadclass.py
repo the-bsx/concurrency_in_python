@@ -1,9 +1,12 @@
+# Extend Python Thread Class
 # # thread class 
 
 
 import urllib.error
 import urllib.request
 from threading import Thread
+
+import requests
 
 
 # 1 . create a subclass of Thread
@@ -25,8 +28,8 @@ class HttpRequestThread(Thread):
 
 def main() -> None:
     urls = [
-        'https://dummyjson.com/http/200',
-        'https://dummyjson.com/http/400'
+        'https://httpbin.org/status/200',
+        'https://httpbin.org/status/400'
     ]
     threads = [HttpRequestThread(url) for url in urls]
     [thread.start() for thread in threads]
