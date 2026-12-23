@@ -6,8 +6,6 @@
 import time
 from threading import Lock, Thread
 
-
-
 count = 0
 
 def increment(value, lock):
