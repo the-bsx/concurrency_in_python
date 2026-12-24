@@ -27,7 +27,7 @@ async def main():
     except CancelledError:
         print("Task has been cancelled")
 
-    
+
 if __name__ == "__main__":
     asyncio.run(main())
         
